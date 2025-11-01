@@ -1,0 +1,13 @@
+{
+  "name": "BACnet MS/TP Analyzer",
+  "apiVersion": "1.0.0",
+  "author": "Murray Kopit",
+  "version": "1.0.0",
+  "description": "BACnet MS/TP protocol analyzer for RS-485 communication",
+  "extensions": {
+    "BACnet MS/TP": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "BACnetAnalyzer.Hla"
+    }
+  }
+}

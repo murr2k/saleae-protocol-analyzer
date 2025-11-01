@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:support.saleae.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(python test_bacnet.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

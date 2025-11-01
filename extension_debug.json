@@ -1,0 +1,13 @@
+{
+  "name": "BACnet MS/TP Debug",
+  "apiVersion": "1.0.0",
+  "author": "Murray Kopit",
+  "version": "1.0.0",
+  "description": "Debug version to see raw BACnet MS/TP bytes",
+  "extensions": {
+    "BACnet Debug": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "BACnetAnalyzer_Debug.Hla"
+    }
+  }
+}
